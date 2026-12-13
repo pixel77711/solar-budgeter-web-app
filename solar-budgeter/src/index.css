@@ -186,3 +186,21 @@ code {
     padding: 22px;
   }
 }
+.saved-configuration {
+  background: #ffffff;
+  border: 1px solid #dce5e9;
+  border-radius: 14px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.saved-configuration h2 {
+  color: #183b50;
+  margin-bottom: 20px;
+}
+
+.saved-configuration p {
+  color: #526777;
+  padding: 10px 0;
+  border-bottom: 1px solid #edf1f3;
+}
