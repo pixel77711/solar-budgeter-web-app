@@ -109,3 +109,80 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+/* Configuration form */
+.configuration-form {
+  background: #ffffff;
+  border: 1px solid #e5ebef;
+  border-radius: 16px;
+  padding: 35px;
+  margin-bottom: 35px;
+}
+
+.section-heading {
+  margin-bottom: 28px;
+}
+
+.section-heading h2 {
+  color: #263f52;
+  font-size: 26px;
+  margin: 10px 0;
+}
+
+.section-heading p:not(.eyebrow) {
+  color: #697b88;
+  font-size: 14px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: #263f52;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  padding: 13px;
+  border: 1px solid #dce4e9;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  color: #263f52;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #4d8964;
+}
+
+.save-button {
+  margin-top: 25px;
+  padding: 13px 22px;
+  background: #315b48;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .configuration-form {
+    padding: 22px;
+  }
+}
