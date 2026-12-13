@@ -9,6 +9,7 @@ function App() {
   const [batteryVoltage, setBatteryVoltage] = useState("");
   const [batteryCapacityAh, setBatteryCapacityAh] = useState("");
   const [batteryChemistry, setBatteryChemistry] = useState("");
+  const [response, setResponse] = useState(null); 
   const handleSubmit = async () => {
     const systemData = {
       name: systemName,
@@ -30,6 +31,11 @@ function App() {
         },
         body: JSON.stringify(systemData),
       });
+      const result = await response.json();
+      console.log(result);
+    } catch (error) {
+      console.error("Error saving configuration:", error);
+    }
 
       const result = await response.json();
       console.log(result);
